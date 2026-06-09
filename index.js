@@ -14,6 +14,18 @@ const resolvers={
         },
         author (){
             return db.authors
+        },
+        review(_,args)
+        {
+            return db.reviews.find((review)=>review.id===args.id)
+        },
+         game(_,args)
+        {
+            return db.games.find((game)=>game.id===args.id)
+        },
+         authors(_,args)
+        {
+            return db.author.find((authors)=>authors.id===args.id)
         }
 
     }
